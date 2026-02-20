@@ -1,1 +1,6 @@
-# csv_tool_0220
+# CSV Tool
+
+CSV fayl o‘qiydi va chiqaradi.
+
+## Run
+python main.py
